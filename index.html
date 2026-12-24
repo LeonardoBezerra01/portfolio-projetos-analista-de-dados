@@ -115,6 +115,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
     }
+    html {
+      scroll-padding-top: 96px;
+    }
   </style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
@@ -125,7 +128,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="flex justify-between items-center max-w-[1200px] mx-auto px-6 md:px-margin-desktop h-full">
         <div class="font-headline font-headline-lg text-headline-lg font-extrabold text-on-surface">Portfolio</div>
         <div class="hidden md:flex items-center gap-8">
-          <a href="#home" class="font-label text-label-lg text-primary border-b-2 border-primary pb-1">Início</a>
+          <a href="#home" class="font-label text-label-lg text-primary border-b-2 border-primary pb-1" aria-current="location">Início</a>
           <a href="#sobre" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1">Sobre mim</a>
           <a href="#ferramentas" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1">Ferramentas</a>
           <a href="#experiencia" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1">Experiência</a>
@@ -180,7 +183,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <aside class="lg:col-span-4 bg-surface-container-low border border-outline-variant rounded-xl p-gutter-lg flex flex-col items-center text-center gap-gutter-lg">
             <div class="relative w-28 h-28">
               <div class="w-full h-full rounded-full overflow-hidden avatar-ring-glow bg-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDC4lH1vJd5HKfNr8bsht1yt7KfychMpai5hHBLzACBOzLQ52ucyBvheCFD-QoEBfRIC2WmyhJAGBSlo9xhFhorrTZD1yuMj3T52UMSdMxLMHjxORi6K6aB9Yu6Pahhuaz3dHqHD1UjtxfVX15MGjZFprm8oOQZF53DDCreW9umAxCKMTq8B-LkDvPB2xfmGCN36jOFPs3g0xFpbiCcFqequrvutvIUs_W7DtLwKyMmHwgMRyodlqHKAzuQ" alt="Leonardo Bezerra, Analista de Dados" class="w-full h-full object-cover">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDyHkrA_QxPoIApf0vKX80w4BL5DCXtYjZCzsjXEkBjwUD-Ewjp5RtCJbKqUA-4kgWeGtr6CH-ufYot4ge_MmEQApTD3f5vNV6PPGPYumLBlyU4TrSjtstlOQt8ARG7KvdzEtVYZsF6AteAZFRdq8CfeVuEpqLAWhnOfXL9sTC4Aaf1gFI7YMt4yMoWdErsTRN3enbCJ_MZPuVBPKREJqItMg1Rgtu-d26CgqV-0Ks6Bwuuoz0v9bZl7-Ch" alt="Leonardo Bezerra, Analista de Dados" class="w-full h-full object-cover">
               </div>
               <span class="absolute bottom-1 right-1 w-4 h-4 rounded-full bg-success border-2 border-surface-container-low" title="Disponível para oportunidades" aria-hidden="true"></span>
             </div>
@@ -204,12 +207,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
 
             <div class="flex items-center justify-center gap-gutter-sm">
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container border border-outline-variant text-on-surface-variant hover:text-primary hover:border-primary transition-colors duration-state-change">
+              <a href="https://www.linkedin.com/in/leonardobezerra01/" target="_blank" rel="noreferrer" aria-label="LinkedIn" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container border border-outline-variant text-on-surface-variant hover:text-primary hover:border-primary transition-colors duration-state-change">
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
                 </svg>
               </a>
-              <a href="https://github.com" target="_blank" rel="noreferrer" aria-label="GitHub" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container border border-outline-variant text-on-surface-variant hover:text-primary hover:border-primary transition-colors duration-state-change">
+              <a href="https://github.com/LeonardoBezerra01" target="_blank" rel="noreferrer" aria-label="GitHub" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container border border-outline-variant text-on-surface-variant hover:text-primary hover:border-primary transition-colors duration-state-change">
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
                 </svg>
@@ -227,7 +230,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 Transformando Dados em Decisões Estratégicas
               </h3>
               <p class="font-body text-body-md text-on-surface-variant text-pretty">
-                Profissional organizado e orientado a resultados, com forte capacidade de organização, diagnóstico e entrega de insights que geram valor real para o negócio, aplicando rigor estatístico e domínio técnico para investigar, estruturar e otimizar processos com foco em traduzir dados em insights acionáveis para a gestão.</p>
+                Profissional organizado e orientado a resultados, com forte capacidade de organização, diagnóstico e entrega de soluções que geram valor real para o negócio, aplicando rigor estatístico e domínio técnico para investigar, estruturar e otimizar processos com foco em traduzir dados em insights acionáveis para a gestão.</p>
               <p class="font-body text-body-md text-on-surface-variant text-pretty">
                 Experiência prática com manipulação de planilhas e bancos de dados, criação de dashboards executivos e aplicação de métodos estatísticos para investigar causas raízes e tendências de negócio. Minha vivência anterior com serviços em nuvem traz um diferencial importante no entendimento de bancos de dados, integração de sistemas e otimização de fluxos de informação.
               </p>
@@ -278,8 +281,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section id="ferramentas" class="max-w-6xl mx-auto px-page-margin pb-section flex flex-col gap-gutter-xl">
         <div class="flex flex-col items-center text-center gap-gutter-sm">
           <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
-            Ferramentas &amp; Tecnologia
-          </h2>
+            Ferramentas &amp; Tecnologias</h2>
           <p class="font-body text-body-md text-on-surface-variant max-w-2xl text-pretty">
             A stack técnica que utilizo no dia a dia para extrair, tratar, modelar e visualizar dados com precisão e eficiência.
           </p>
@@ -411,7 +413,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <li>Simulei um cenário real de migração e modernização de uma infraestrutura na nuvem, com o objetivo de desenvolver uma solução viável para um e-commerce em expansão, suportando o aumento da demanda.</li>
                 </ul>
                 <p class="font-label text-label-md text-on-surface-variant pt-gutter-xs">
-                  <span class="text-primary font-semibold">Ferramentas:</span> <span>AWS |&nbsp; Docker | SQL | Linux | Git</span>
+                  <span class="text-primary font-semibold">Ferramentas:</span> <span>AWS |  Docker | SQL | Linux | Git</span>
                 </p>
               </article>
 
@@ -424,11 +426,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </p>
                 <ul class="list-disc pl-gutter-md flex flex-col gap-gutter-xs pt-gutter-xs font-body text-body-md text-on-surface-variant">
                   <li>Organizei materiais digitais (slides, videoaulas e biblioteca online) seguindo padrões de qualidade e catalogação, garantindo a disponibilidade dos conteúdos para os universitários.</li>
-                  <li>Prestei apoio administrativo e suporte operacional contínuo às demandas de especialistas e professores,&nbsp;prezando pela qualidade dos materiais para atender às necessidades empresariais da equipe.</li>
+                  <li>Prestei apoio administrativo e suporte operacional contínuo às demandas de especialistas e professores, prezando pela qualidade dos materiais para atender às necessidades empresariais da equipe.</li>
                   <li>Desenvolvi planilhas e dashboards, no Excel e Power BI, com o levantamento de equipamentos para manutenção e resolução de problemas no site da empresa, garantindo o cumprimento dos prazos escolares.</li>
                 </ul>
                 <p class="font-label text-label-md text-on-surface-variant pt-gutter-xs">
-                  <span class="text-primary font-semibold">Ferramentas:</span> <span>Suporte Técnico | Excel | Power BI&nbsp; | Estatística</span></p>
+                  <span class="text-primary font-semibold">Ferramentas:</span> <span>Suporte Técnico | Excel | Power BI  | Estatística</span></p>
               </article>
             </div>
           </div>
@@ -462,7 +464,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <p class="font-body text-body-md text-on-surface-variant text-pretty pt-gutter-xs">
                   Especialização prática e formação profissional com foco em resolver problemas de negócio através de dados. Aprendi e pratiquei todo o ciclo analítico: da extração e limpeza de dados à apresentação de insights para tomada de decisão.<!-- notionvc: e165c038-fb61-4705-8154-95fc5e50405f --></p>
                 <p class="font-body text-body-md text-on-surface-variant text-pretty pt-gutter-xs">
-                  <span class="font-semibold text-on-surface">Disciplinas relevantes:</span>&nbsp;Excel, Power BI, SQL, Python, Estatística Aplicada, Técnicas de Análise e Visão de Negócio.
+                  <span class="font-semibold text-on-surface">Disciplinas relevantes:</span> Excel, Power BI, SQL, Python, Estatística Aplicada, Técnicas de Análise e Visão de Negócio.
                 </p>
               </article>
 
@@ -472,7 +474,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="font-label text-label-sm text-primary tabular-nums">2021 - 2023 | EEEP Professor José Augusto Torres</span>
                 <p class="font-body text-body-md text-on-surface-variant text-pretty pt-gutter-xs"><span style="letter-spacing: 0px; text-wrap-mode: initial; background-color: transparent;">Formação técnica com ênfase em tecnologia da informação, lógica de programação e fundamentos de banco de dados. Desenvolvi conhecimentos em organização e processamento de informações, raciocínio lógico e resolução de problemas, construindo uma base técnica relevante para trabalhar com análise e interpretação de dados.</span></p>
                 <p class="font-body text-body-md text-on-surface-variant text-pretty pt-gutter-xs">
-                  <span class="font-semibold text-on-surface">Disciplinas relevantes:</span>&nbsp;Banco de Dados, Lógica de Programação, Redes de Computadores, Matemática e Estatística.</p>
+                  <span class="font-semibold text-on-surface">Disciplinas relevantes:</span> Banco de Dados, Lógica de Programação, Redes de Computadores, Matemática e Estatística.</p>
               </article>
             </div>
           </div>
@@ -486,7 +488,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             Projetos em Destaque
           </h2>
           <p class="font-body text-body-md text-on-surface-variant max-w-2xl text-pretty">
-            Análises completas e dashboards interativos desenvolvidos para resolver problemas reais, do tratamento da base até a entrega de insights acionáveis.
+            Análises completas e dashboards interativos desenvolvidos para resolver problemas de negócio, do tratamento da base até a entrega de insights acionáveis.
           </p>
 
           <div class="flex flex-wrap items-center justify-center gap-gutter-sm pt-gutter-xs" role="group" aria-label="Filtrar projetos por área">
@@ -510,9 +512,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
           <!-- Projeto 1 -->
-          <article data-category="bi" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails('margem-varejo')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectDetails('margem-varejo');}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
+          <article data-category="bi" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="window.location.href=&#39;projeto-detalhes-01.html&#39;" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();window.location.href=&#39;projeto-detalhes-01.html&#39;;}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
             <div class="aspect-video w-full overflow-hidden bg-surface-container border-b border-outline-variant">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCijjsLzit_9x9fHxhsDKq3037suMKLNzsoKApLEp_EiQ7S6RSagANjQiLa2M_I1giBDn9lqw6lpY2roi5IkcsbDnXM7ffsfHVq3Bi48kdP-rOwd-TSr-CfAc5g-e2IFM9hN6L__-myvBUWjzX-jEK4t6Qocu1UDESNlnZPVNpWPkYH-2LETXyVtnxBR_VGR0UQ0jHE9jDhXLu4FfUfwJP9Meqx6iKEBiTwNHDmLB_HORH63yaOTF8E-5bJXA" alt="Dashboard executivo de performance comercial e margem no varejo" class="w-full h-full object-cover">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDeo1x5heODFO4a7o6uBSyTtRpz0TQrxfGItAm5dvRTGNKkIGWmGnIBjYpYqFm1G0l8EgJdFKwLEG5i08oNhOztiBunUOYBT3qdq4oVPYnWfebCItsGUyAVnhWrZTZ5uD8epnGp3r0aiip9Lx_s6RnGTQRl9xigPOsXX4fsVal2wOcf7NFlIimZvcIPcIqwghhXw7IpfMsRFDfcmOuqq1S42v1HgoyFmcT6MeQS2BqM1OI-_u_86EurMacExQ" alt="Dashboard executivo de performance comercial e margem no varejo" class="w-full h-full object-cover">
             </div>
             <div class="p-gutter-lg flex flex-col gap-gutter-sm">
               <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">
@@ -529,9 +531,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </article>
 
           <!-- Projeto 2 -->
-          <article data-category="python" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails('previsao-churn')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectDetails('previsao-churn');}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
+          <article data-category="python" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails(&#39;previsao-churn&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openProjectDetails(&#39;previsao-churn&#39;);}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
             <div class="aspect-video w-full overflow-hidden bg-surface-container border-b border-outline-variant">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3YrTvmn_q0Mv96F5vUvixaSnl1HGFEhLe_AISLSBhYusrlA0SEjifrgnbIJ2RW8_DeJgQSkv4yzc3lCZdnFGYOlDcTo7Eigirt_tdepDB7R9100jV7JGu96qHRPS7DGQRY74YJLW9Ee7zEBuBgjpe28BO_wB0fMgd3ke1mg5ko55reQvHmYKiRNYMk1UIJ6CIlFCobhx5P0vPtaqRN92WdR4VYWTtD1CjnbPlnqnfu-zemOUoBc4J4RMoN_l5vw" alt="Análise de coortes e previsão de churn em Python" class="w-full h-full object-cover">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-OaglQsMP3KeJfIP2AOlRd_kjZVBjGiACGHvcqFwdFs2Lo7W4Su__YGypBNFmhVn1r0cCJ7Qy1VlLjnulfwDcedrs2XqetmSl12rUWon_3s7YEeapv48vxlsF3Rv7UN5Jtzu_tj_3rG4fDygWXNUmQxYaWdcEsktjDOnJPYTFikUchav9x4b2Ra5Wnw3AebAKMxaozQWE55foWVYjLCuy2u_F7K3bZgzLpX_dJ9NoV_ihF0jeGC1povIym428TA" alt="Análise de coortes e previsão de churn em Python" class="w-full h-full object-cover">
             </div>
             <div class="p-gutter-lg flex flex-col gap-gutter-sm">
               <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">
@@ -548,9 +550,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </article>
 
           <!-- Projeto 3 -->
-          <article data-category="eng" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails('datamart-dbt')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectDetails('datamart-dbt');}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
+          <article data-category="eng" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails(&#39;datamart-dbt&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openProjectDetails(&#39;datamart-dbt&#39;);}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
             <div class="aspect-video w-full overflow-hidden bg-surface-container border-b border-outline-variant">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC05gZskIhM-kiuiqNA9iu_KzxLaTH0RU2zP36OFj6HpCXnl1xmXVfSmCI-iNFgguE0CBhW2KaUUcfci0a5f5y_ZzJMQsCAGyseS5d6OA0HdEnhlkmL2VwwpfXMrx76IxhePjvWxbEVyTMWg3gCAngrCCKa9gl1xc7-5oBeLCUOXXjFLynSuyVT62XtFhePpNP_TNYY-WCRMY2D8_mUU9BlhKqivvp9w2gF0-loIX3qFK4yRS5Vti3Gck1efcvY" alt="Arquitetura de pipeline analítico com dbt e BigQuery" class="w-full h-full object-cover">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_lD05Ph5ODLL1nKAfZiv4cUp9TxRAE5ingV8wH6IHsK8M4uj-0uaXD08Gmle2l5p3pg1nVNYkHmo79gbWPhaznG33dC4pUi7Og1EeKPvV3Yth9RbyKzdsPWN7BfWoZMB0KpgFaG20wgQYxrSOqOJmYR75yWI6dT1UIv0wHMx56ub-J0hN8G5gm8Bz-HeRaFkPcS0MJgOCPPAqqvO99UTTC674WA_LEThIl6q12MlPvzIWT6_JqXM7IlS5fzGB" alt="Arquitetura de pipeline analítico com dbt e BigQuery" class="w-full h-full object-cover">
             </div>
             <div class="p-gutter-lg flex flex-col gap-gutter-sm">
               <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">
@@ -567,9 +569,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </article>
 
           <!-- Projeto 4 -->
-          <article data-category="bi" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails('sla-logistico')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectDetails('sla-logistico');}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
+          <article data-category="bi" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails(&#39;sla-logistico&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openProjectDetails(&#39;sla-logistico&#39;);}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
             <div class="aspect-video w-full overflow-hidden bg-surface-container border-b border-outline-variant">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBjA9fioRa50NKetjSDVx0SqtBtfr9W69iwmETqEYTIOSAvNedC-HuJ94oQsO1xIBitMQkJOq9P4Sm6doWoUNwhplFC14zSTbb3P2pXjGAaFMwhjYFwt9NJH9Vem4ozchwDs26qq1LNICtdFlOdcDEjdh-cW8Y_luoqUwiNV21Ap-4iyzB0hzyB3jwR3GXsSEgr5ZQwJ0Y2qBLc5TpC0uejNCy47QiN7wSKLrQdMN3ctvVMIALGFffZ3To2afzMeg" alt="Dashboard de SLA logístico e eficiência de rotas" class="w-full h-full object-cover">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDo8NxW0rK8XPd9GlY7cBOqE8ya2SnimTOlFrmKQmNkW9J-SRGPP510UfFsJ0cATsGYmRGs_zmrMa17bj715Liuo0pCIrk1YU8Yj6zbQMqqvQwHtroSofEfHtVjbQVJqQMhLp7tp6ecbdXHBu4u4ZcAzQYRXLO8TDWhpq_lm-ccZ7X5LKw7N9qwwSE7qaM99i-2cQHQYwTm6SJ3u4-GZQtsED6P0aLzFUkzM_Fs7W_G860SLoPpVm_By7sBV24y2A" alt="Dashboard de SLA logístico e eficiência de rotas" class="w-full h-full object-cover">
             </div>
             <div class="p-gutter-lg flex flex-col gap-gutter-sm">
               <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">
@@ -586,9 +588,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </article>
 
           <!-- Projeto 5 -->
-          <article data-category="cloud" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails('migracao-cloud')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectDetails('migracao-cloud');}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
+          <article data-category="cloud" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails(&#39;migracao-cloud&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openProjectDetails(&#39;migracao-cloud&#39;);}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
             <div class="aspect-video w-full overflow-hidden bg-surface-container border-b border-outline-variant">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAnkYbpQOlWsTg07jEEWIXfKXqsjJEF8ewmJxNBH5Jd47HRuxuAr7gPo37rgX4R2Sfgfo9znfmDNvWEHG5LS5tZe2_bKCYKXJgqmkDxy3C_K66S2aSKrgAFOQbaNICqPnFW972Xkff2IfFG0Tc09pQd_AG-_F04nvq2qWcP31hy9_d3_PsFB0-bcHfkiaUmekBoJGp5hoH4vcUUqe-oNCrG2z6xz1dMqE4fDmQ0cUNR_XM-kq3h5RC9qLxghF8G3gzj5w" alt="Arquitetura de migração e modernização em nuvem AWS e Oracle" class="w-full h-full object-cover">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDi7uNcpv22L_109exqBBQ0-Ghv1zQqXNxwlOcplsRmOtWbR6c8Ku1K5d3mrJsJvW7A1VrtAQT0YMes8AxSSydt7yDcxsE3DSTSWrrHUAMBK-ryg-xUXF07rsXREKKV9KsQF_Z1_mjVqQgbtOpKbtPQciSsnWRmChtWrcds0m-bcc40aUVUVup5aphHWrg0EBH7Wzc949BhsXGsowe6AAvdGNrSTW51zKcwQS1ZrzgHX4DziYV_fuxyvUAIzkfwzPr-5A" alt="Arquitetura de migração e modernização em nuvem AWS e Oracle" class="w-full h-full object-cover">
             </div>
             <div class="p-gutter-lg flex flex-col gap-gutter-sm">
               <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">
@@ -605,9 +607,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </article>
 
           <!-- Projeto 6 -->
-          <article data-category="python" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails('fluxo-caixa')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectDetails('fluxo-caixa');}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
+          <article data-category="python" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" role="button" tabindex="0" onclick="openProjectDetails(&#39;fluxo-caixa&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openProjectDetails(&#39;fluxo-caixa&#39;);}" class="project-card h-full bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-primary transition-colors duration-state-change cursor-pointer">
             <div class="aspect-video w-full overflow-hidden bg-surface-container border-b border-outline-variant">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtq7X0o6wh-JAQUWQCPRbKwKLxeKQzhu2aGpQFUb0Fa-ozUKaO9vgxoXPiGiNln1rRN361dV5Ros_0Wd64rB-x1P6lC9-WKx5luSDHMnxTUWdh4FYk6kQKWCn6wJT7NQo26D51BneQw43X-9QLtWvY3vmAifp4ZSOKrM95yGWX7sOqqsHv_G5jMdM8jfG_khUOm_3YlRYE6TP0-yfcUvcX_35StT2WioFZK0-VIfa8soSD62SvhcXtiuPmBWa5T00" alt="Dashboard de fluxo de caixa e projeção financeira" class="w-full h-full object-cover">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJi7SY2DvVA6vM0JsZ4jfGMY4y-Wi9Qs8OAKFwvL9VCrmQPp96R-Yexinqw72R4JEVxB9RgxLTZ6IHaApCpiUFClann4P29mJ3Dd1ITadMHN2kI1oaxrx3IXdbDrgbVKq7ihlvIMdHrh_HZanruswmZDhWN_acWINgnzTU0ZnvpOx69yxIoNBwUcGV4siTZ_q_DTm6p5PJ1mPdCAfP0zBBpqHwR_zWlv7q1naT3VWOZbduh0fYl3-wVEyU0E4BbN8" alt="Dashboard de fluxo de caixa e projeção financeira" class="w-full h-full object-cover">
             </div>
             <div class="p-gutter-lg flex flex-col gap-gutter-sm">
               <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">
@@ -625,7 +627,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <div class="flex justify-center pt-gutter-sm">
-          <button type="button" onclick="document.querySelector('.filter-btn[data-filter=&quot;all&quot;]').click()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-md bg-primary text-on-primary font-label text-label-lg btn-primary-glow hover:bg-secondary transition-colors duration-state-change">
+          <button type="button" onclick="document.querySelector(&#39;.filter-btn[data-filter=&#34;all&#34;]&#39;).click()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-md bg-primary text-on-primary font-label text-label-lg btn-primary-glow hover:bg-secondary transition-colors duration-state-change">
             <span>Ver Todos os Projetos</span>
           </button>
         </div>
@@ -677,7 +679,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
 
             <div class="relative aspect-video w-full rounded-lg overflow-hidden border border-outline-variant bg-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe2VIQ07QyFNyb9xGgJFgNUDWiUU-ur4f9oHXUSle9dcs429o1v4hN9ug_GjyTG5KfDlMYN03JOxlHLu0gsJnkBHcm7P2HWoM_PGPQ2-p_IHUsmi2vVV5lInuL2kEOduiReUUz2KyxcKHMGISh4uHC3yBsCo8aO_dFh_Mqpy0kv8RSWZTMIj7_Dgs8P653tUzcFvE_nGuTvEj9xiXiVwKdt7kARLePw3Fod2Nwu8Ys1itstH_NTu74RyYHqQ" alt="Mapa de localização em Senador Pompeu, Ceará" class="w-full h-full object-cover">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZVialxZnuWdTqdMernRIq6-9FEvp6LWfEp0p5EF7ORwJ8Y15MuLbK2unGXFa4jZkiNMxgALp9XnODcis9mf1kS4-ic8BA3pg0zWwzDY7__ttTU3tgEZb8y8n51WKsIethPz5eBfmd5mUaQljQjzhc00np47h2ovvLAVh3tZueqXtyMANnATEyL97tT3rArdG2nqS0nKvBeRN6lBlOsURK_XZ9FkGN8lfnQ0_7EenmyoambQd92ZbFqYEubA" alt="Mapa de localização em Senador Pompeu, Ceará" class="w-full h-full object-cover">
               <a href="https://maps.google.com/?q=Senador+Pompeu,CE,Brasil" target="_blank" rel="noreferrer" class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-md bg-surface-container-low/95 border border-outline-variant font-label text-label-sm text-primary hover:border-primary transition-colors duration-state-change">
                 <span>Abrir no Mapa</span>
                 <span class="material-symbols-outlined text-label-lg" aria-hidden="true">open_in_new</span>
@@ -691,26 +693,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                 <div class="flex flex-col gap-gutter-xs">
                   <label for="contactName" class="font-label text-label-md text-on-surface">Seu Nome</label>
-                  <input id="contactName" name="name" type="text" required="" placeholder="Como posso te chamar?" class="w-full px-gutter-md py-3 rounded-md bg-surface-container border border-outline-variant text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                  <input id="contactName" name="name" type="text" required placeholder="Como posso te chamar?" class="w-full px-gutter-md py-3 rounded-md bg-surface-container border border-outline-variant text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
                 </div>
 
                 <div class="flex flex-col gap-gutter-xs">
                   <label for="contactEmail" class="font-label text-label-md text-on-surface">Seu E-mail</label>
-                  <input id="contactEmail" name="email" type="email" required="" placeholder="seu@email.com" class="w-full px-gutter-md py-3 rounded-md bg-surface-container border border-outline-variant text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                  <input id="contactEmail" name="email" type="email" required placeholder="seu@email.com" class="w-full px-gutter-md py-3 rounded-md bg-surface-container border border-outline-variant text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
                 </div>
               </div>
 
               <div class="flex flex-col gap-gutter-xs">
                 <label for="contactSubject" class="font-label text-label-md text-on-surface">Assunto</label>
-                <input id="contactSubject" name="subject" type="text" required="" placeholder="Ex.: Oportunidade em Análise de Dados ou Projeto de BI" class="w-full px-gutter-md py-3 rounded-md bg-surface-container border border-outline-variant text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
+                <input id="contactSubject" name="subject" type="text" required placeholder="Ex.: Oportunidade em Análise de Dados ou Projeto de BI" class="w-full px-gutter-md py-3 rounded-md bg-surface-container border border-outline-variant text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change">
               </div>
 
               <div class="flex flex-col gap-gutter-xs">
                 <label for="contactMessage" class="font-label text-label-md text-on-surface">Mensagem</label>
-                <textarea id="contactMessage" name="message" rows="5" required="" placeholder="Escreva sua mensagem, detalhes da vaga ou desafio de dados..." class="w-full px-gutter-md py-3 rounded-md bg-surface-container border border-outline-variant text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change resize-y"></textarea>
+                <textarea id="contactMessage" name="message" rows="5" required placeholder="Escreva sua mensagem, detalhes da vaga ou desafio de dados..." class="w-full px-gutter-md py-3 rounded-md bg-surface-container border border-outline-variant text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors duration-state-change resize-y"></textarea>
               </div>
 
-              <div id="contactFeedback" hidden="" class="rounded-md bg-primary-container border border-primary/40 px-gutter-md py-3 font-body text-body-md text-on-primary-container">
+              <div id="contactFeedback" hidden class="rounded-md bg-primary-container border border-primary/40 px-gutter-md py-3 font-body text-body-md text-on-primary-container">
                 Mensagem preparada com sucesso! Você também pode enviar diretamente para leonardobezerra718@gmail.com.
               </div>
 
@@ -738,8 +740,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <div class="flex flex-wrap items-center justify-center gap-gutter-xl">
           <nav aria-label="Links do rodapé" class="flex items-center gap-gutter-lg">
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change">LinkedIn</a>
-            <a href="https://github.com" target="_blank" rel="noreferrer" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change">GitHub</a>
+            <a href="https://www.linkedin.com/in/leonardobezerra01/" target="_blank" rel="noreferrer" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change">LinkedIn</a>
+            <a href="https://github.com/LeonardoBezerra01" target="_blank" rel="noreferrer" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change">GitHub</a>
             
             <a href="#contato" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change">E-mail</a>
           </nav>
@@ -751,7 +753,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- Case Detail Modal -->
-  <div id="caseModal" hidden="" class="fixed inset-0 z-50 bg-surface-container-lowest/80 flex items-center justify-center p-page-margin">
+  <div id="caseModal" hidden class="fixed inset-0 z-50 bg-surface-container-lowest/80 flex items-center justify-center p-page-margin">
     <div role="dialog" aria-modal="true" aria-labelledby="modalTitle" class="bg-surface-container border border-outline-variant rounded-xl max-w-lg w-full p-gutter-xl flex flex-col gap-gutter-md">
       <div class="flex items-start justify-between gap-gutter-md">
         <div class="flex flex-col gap-gutter-xs">
@@ -843,7 +845,72 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       feedback.removeAttribute('hidden');
       event.target.reset();
     }
+
+    // Active navigation link scroll-spy
+    (function initNavScrollSpy() {
+      const navLinks = Array.from(document.querySelectorAll('nav[aria-label="Navegação principal"] a[href^="#"]'));
+      if (!navLinks.length) return;
+
+      const ACTIVE_CLASS = 'font-label text-label-lg text-primary border-b-2 border-primary pb-1';
+      const INACTIVE_CLASS = 'font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1';
+
+      const sections = navLinks
+        .map((link) => {
+          const id = link.getAttribute('href').slice(1);
+          const el = document.getElementById(id);
+          return el ? { id, el, link } : null;
+        })
+        .filter(Boolean);
+
+      function setActiveLink(activeId) {
+        sections.forEach(({ id, link }) => {
+          if (id === activeId) {
+            link.className = ACTIVE_CLASS;
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.className = INACTIVE_CLASS;
+            link.removeAttribute('aria-current');
+          }
+        });
+      }
+
+      function updateActiveSection() {
+        const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
+        if (atBottom && sections.length) {
+          setActiveLink(sections[sections.length - 1].id);
+          return;
+        }
+
+        let currentId = sections[0].id;
+        for (const item of sections) {
+          if (item.el.getBoundingClientRect().top <= 140) {
+            currentId = item.id;
+          }
+        }
+        setActiveLink(currentId);
+      }
+
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(() => {
+            updateActiveSection();
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }, { passive: true });
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          setActiveLink(link.getAttribute('href').slice(1));
+        });
+      });
+
+      window.addEventListener('hashchange', updateActiveSection);
+      updateActiveSection();
+    })();
   </script>
 
 
-<iframe data-snapdom-internal="" aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal="" aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal="" aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal="" aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal="" aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal="" aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal="" aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal="" aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal="" aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><div data-snapdom-internal id="snapdom-sandbox" data-snapdom-sandbox="true" aria-hidden="true" style="position: absolute; left: -9999px; top: -9999px; width: 0px; height: 0px; overflow: hidden;"></div></body></html>
